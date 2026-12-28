@@ -1,0 +1,31 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>퇴근 타이머 피드 미리보기</title><link rel="icon" href="me.png"><style>
+*{box-sizing:border-box;margin:0}body{font:15px/1.55 -apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#111;background:#fff;word-break:keep-all}
+main{width:min(470px,100%);margin:0 auto 60px}header{display:flex;align-items:center;gap:11px;padding:12px 14px}header img{width:38px;height:38px;border-radius:50%}header b{display:block;line-height:1.3}header a{color:#00376b;text-decoration:none;font-size:14px}
+.v{position:relative;background:#eee}.t{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.t::-webkit-scrollbar{display:none}.t>*{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;scroll-snap-stop:always;display:block}
+button{font:inherit;border:0;cursor:pointer}.n{position:absolute;top:calc(50% - 20px);width:40px;height:40px;border-radius:50%;background:#fffd;font-size:20px;line-height:1}.p{left:8px}.x{right:8px}.c,.s{position:absolute;right:12px;background:#111c;color:#fff;border-radius:16px;padding:5px 11px;font-size:13px}.c{top:12px}.s{bottom:12px;padding:8px 14px}[hidden]{display:none}
+.d{display:flex;gap:5px;justify-content:center;padding:12px}.d i{width:7px;height:7px;border-radius:50%;background:#ccc}.d .on{background:#ff571f}.m{padding:0 14px;white-space:pre-line}.m span{color:#00376b}
+</style></head><body><main><header><img src="me.png" alt=""><div><b>읏맨</b><a href="goods/#timer">프로필 링크: 읏맨 디지털굿즈</a></div></header>
+<div class="v"><div class="t" id="t" tabindex="0" aria-label="게시물 2장"><img src="1.jpg" alt="아직 1시야? 퇴근까지 세어 주는 바탕화면"><video id="f" src="2.mp4" playsinline muted loop preload="auto"></video></div><button class="n p" id="p" aria-label="이전" hidden>‹</button><button class="n x" id="x" aria-label="다음">›</button><div class="c" id="c">1/2</div><button class="s" id="s" hidden>소리 켜기</button></div>
+<div class="d"><i class="on"></i><i></i></div><div class="m">퇴근 타이머 출시!!
+
+점심 먹고 한참 지난 것 같은데 아직 1시인 날, 있지?
+퇴근까지 남은 시간, 이제 바탕화면에서 나랑 같이 세자 ⏰
+
+일하고, 기지개 켜고, 커피도 같이 마셔.
+퇴근 시각도 네 맘대로 맞출 수 있어.
+너는 오늘 몇 시 퇴근이야? 남은 시간 댓글로 적어 줘 🙌
+
+📥 받는 법
+지금 저장하고, 내 PC에서 프로필 링크를 열어 줘.
+[받기]를 누르고 새 폴더에 넣어서 더블클릭하면 끝! (Windows·Mac)
+
+※ 개인 사용 목적으로만 이용할 수 있으며, 상업적 이용 및 재배포는 금지됩니다.
+※ 회사 보안 정책에 따라 실행되지 않을 수 있어요.
+
+<span>#디지털굿즈 #읏맨 #배경화면 #퇴근타이머 #움직이는배경화면 #무료배경화면 #퇴근 #직장인 #2027 #AI #생성형AI</span>
+※본 콘텐츠는 생성형 AI로 제작되었습니다.</div></main><script>
+const $=i=>document.getElementById(i),t=$('t'),f=$('f'),dots=document.querySelectorAll('.d i');let k=0;
+function set(n){if(n===k)return;k=n;$('c').textContent=n+1+'/2';$('p').hidden=!n;$('x').hidden=!!n;$('s').hidden=!n;dots.forEach((d,i)=>d.className=i===n?'on':'');if(n){f.currentTime=0;f.play().catch(()=>{})}else f.pause()}
+t.addEventListener('scroll',()=>set(Math.round(t.scrollLeft/t.clientWidth)),{passive:true});const go=n=>t.scrollTo({left:n*t.clientWidth,behavior:'smooth'});$('p').onclick=()=>go(0);$('x').onclick=()=>go(1);
+$('s').onclick=()=>{f.muted=!f.muted;$('s').textContent=f.muted?'소리 켜기':'소리 끄기';if(!f.muted){f.currentTime=0}f.play()};
+</script></body></html>
